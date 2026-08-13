@@ -1,0 +1,73 @@
+name: Bug report
+description: Report a reproducible problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a bug.
+
+  - type: input
+    id: version
+    attributes:
+      label: i3-workspace-warp version
+      description: Output of `i3-workspace-warp --version`.
+      placeholder: i3-workspace-warp 0.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: i3-version
+    attributes:
+      label: i3 version
+      description: Output of `i3 --version`.
+    validations:
+      required: true
+
+  - type: input
+    id: distro
+    attributes:
+      label: Distribution
+      placeholder: Debian 13
+    validations:
+      required: true
+
+  - type: textarea
+    id: layout
+    attributes:
+      label: Monitor layout
+      description: Describe the physical layout and, if useful, paste relevant `xrandr --query` output.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: dropdown
+    id: dpms
+    attributes:
+      label: Does it involve DPMS, display sleep, hotplugging, or docking?
+      options:
+        - "No"
+        - "Yes"
+        - "Not sure"
+    validations:
+      required: true

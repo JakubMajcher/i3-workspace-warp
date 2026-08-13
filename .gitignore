@@ -1,0 +1,17 @@
+# Build output
+i3-workspace-warp
+
+# Compiler / tooling artifacts
+*.o
+*.a
+*.so
+*.dSYM/
+compile_commands.json
+
+# Editor / OS files
+.DS_Store
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
